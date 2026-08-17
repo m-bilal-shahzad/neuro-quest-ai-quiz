@@ -166,7 +166,7 @@ let currentQuestionIndex = 0;
 // To Store Total Correct Answers
 let correctAnswerIndex = 0;
 // For Quiz Timer
-const quizTimeLimit = 15;
+const quizTimeLimit = 50;
 let currentTime = quizTimeLimit;
 let timer = null;
 
